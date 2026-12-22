@@ -35,4 +35,32 @@
 # print(a<<1) #20 ,(a>>n => a/(2^n)) ,right sifting by 1, it's doubling the value of 'a'
 # print(a>>1) #5  ,(a<<n => a*(2^n)) ,left shifting by 1,it's become half of the number
 
+# Chaining comparison
+a=5
+b=a
+c=7
+d=10
+# print(a<b and b<c)
+# print(a<b<c)
+#
+# print(a==b and b<c )
+# print(a==b<c)
+
+# print(a>b and b<c and c> d)
+# print(a>b<c> d)
+
+# is and is not:
+if b is a:
+ print('b is a')
+x=25
+y=x
+if x is y:
+  print('x is y')
+
+a='hello'
+b='hello'
+if a is b:
+ print('a is b')
+ print(id(a))
+ print(id(b))
 
